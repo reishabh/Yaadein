@@ -1,0 +1,59 @@
+<Application x:Class="Yaadein.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             StartupUri="MainWindow.xaml">
+  <Application.Resources>
+    <Color x:Key="Ink">#EAF3FF</Color>
+    <Color x:Key="Muted">#8FA7C2</Color>
+    <Color x:Key="Canvas">#081321</Color>
+    <Color x:Key="Paper">#0E1B2B</Color>
+    <Color x:Key="Green">#49E0C2</Color>
+    <SolidColorBrush x:Key="InkBrush" Color="{StaticResource Ink}" />
+    <SolidColorBrush x:Key="MutedBrush" Color="{StaticResource Muted}" />
+    <SolidColorBrush x:Key="CanvasBrush" Color="{StaticResource Canvas}" />
+    <SolidColorBrush x:Key="PaperBrush" Color="{StaticResource Paper}" />
+    <SolidColorBrush x:Key="GreenBrush" Color="{StaticResource Green}" />
+    <LinearGradientBrush x:Key="AeroGlassBrush" StartPoint="0,0" EndPoint="0,1">
+      <GradientStop Color="#314E82" Offset="0" />
+      <GradientStop Color="#172B4D" Offset="0.46" />
+      <GradientStop Color="#0A1728" Offset="1" />
+    </LinearGradientBrush>
+    <LinearGradientBrush x:Key="AeroSidebarBrush" StartPoint="0,0" EndPoint="0,1">
+      <GradientStop Color="#172A46" Offset="0" />
+      <GradientStop Color="#101F35" Offset="0.52" />
+      <GradientStop Color="#0B1728" Offset="1" />
+    </LinearGradientBrush>
+    <LinearGradientBrush x:Key="AeroSelectedBrush" StartPoint="0,0" EndPoint="0,1">
+      <GradientStop Color="#5BE6D0" Offset="0" />
+      <GradientStop Color="#51AEEB" Offset="0.48" />
+      <GradientStop Color="#7465DA" Offset="1" />
+    </LinearGradientBrush>
+    <RadialGradientBrush x:Key="NebulaBackdrop" Center="0.88,0.05" GradientOrigin="0.88,0.05" RadiusX="0.92" RadiusY="0.9">
+      <GradientStop Color="#30283B83" Offset="0" />
+      <GradientStop Color="#14114D62" Offset="0.46" />
+      <GradientStop Color="#00081320" Offset="1" />
+    </RadialGradientBrush>
+    <SolidColorBrush x:Key="AccentBrush" Color="#49E0C2" />
+    <SolidColorBrush x:Key="CardInkBrush" Color="#17324B" />
+    <SolidColorBrush x:Key="CardMutedBrush" Color="#59758F" />
+    <Style TargetType="Button">
+      <Setter Property="FontFamily" Value="Segoe UI" />
+      <Setter Property="FontSize" Value="13" />
+      <Setter Property="Cursor" Value="Hand" />
+      <Setter Property="Padding" Value="15,9" />
+      <Setter Property="BorderThickness" Value="0" />
+      <Style.Triggers>
+        <EventTrigger RoutedEvent="Mouse.MouseEnter">
+          <BeginStoryboard><Storyboard><DoubleAnimation Storyboard.TargetProperty="Opacity" To="0.9" Duration="0:0:0.12" /></Storyboard></BeginStoryboard>
+        </EventTrigger>
+        <EventTrigger RoutedEvent="Mouse.MouseLeave">
+          <BeginStoryboard><Storyboard><DoubleAnimation Storyboard.TargetProperty="Opacity" To="1" Duration="0:0:0.16" /></Storyboard></BeginStoryboard>
+        </EventTrigger>
+      </Style.Triggers>
+    </Style>
+    <Style TargetType="TextBlock">
+      <Setter Property="FontFamily" Value="Segoe UI" />
+      <Setter Property="Foreground" Value="{StaticResource InkBrush}" />
+    </Style>
+  </Application.Resources>
+</Application>
